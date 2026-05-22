@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ce6pvpe7qedml"
+path="res://.godot/imported/Shyrma1LP.obj-f8d820c8c1f02ff4cef6986b7574a1e3.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Shyrma1LP.obj-f8d820c8c1f02ff4cef6986b7574a1e3.mesh"]
+
+source_file="res://assets/external/cgtrader_hospital/Hospital/Curtain/Shyrma1LP.obj"
+dest_files=["res://.godot/imported/Shyrma1LP.obj-f8d820c8c1f02ff4cef6986b7574a1e3.mesh", "res://.godot/imported/Shyrma1LP.obj-f8d820c8c1f02ff4cef6986b7574a1e3.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

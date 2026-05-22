@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local system files
+.DS_Store
+
+# Original downloaded archives are kept locally only.
+/assets/source/

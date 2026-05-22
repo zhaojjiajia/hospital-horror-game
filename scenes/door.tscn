@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/door.gd" id="1_door"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_door"]
+size = Vector3(0.95, 2.15, 0.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_door"]
+size = Vector3(0.95, 2.15, 0.16)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_door"]
+albedo_color = Color(0.18, 0.12, 0.08, 1)
+roughness = 0.82
+
+[node name="Door" type="Node3D"]
+script = ExtResource("1_door")
+
+[node name="Body" type="StaticBody3D" parent="."]
+position = Vector3(0.475, 1.075, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body"]
+mesh = SubResource("BoxMesh_door")
+surface_material_override/0 = SubResource("StandardMaterial3D_door")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body"]
+shape = SubResource("BoxShape3D_door")
